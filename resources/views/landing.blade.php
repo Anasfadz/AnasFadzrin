@@ -7,7 +7,46 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Anas Fadzrin - Premium Real Estate</title>
+    <title>Anas Fadzrin - Software Developer & Payment Gateway Specialist</title>
+    <meta name="description" content="Experienced Laravel developer specializing in FPX & Credit Card payment integration, PCI-DSS compliance, and high-performance web applications.">
+    <meta name="keywords" content="Anas Fadzrin, Laravel Developer, Payment Gateway Integration, PHP, PCI-DSS, API Development, Software Engineer, Malaysia">
+    <meta name="author" content="Anas Fadzrin">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="{{ url('/') }}">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="{{ url('/') }}">
+    <meta property="og:title" content="Anas Fadzrin - Software Developer & Payment Gateway Specialist">
+    <meta property="og:description" content="Building secure, scalable payment gateways and high-performance Laravel applications.">
+    <meta property="og:image" content="{{ asset('images/hero_developer.png') }}">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="{{ url('/') }}">
+    <meta property="twitter:title" content="Anas Fadzrin - Software Developer & Payment Gateway Specialist">
+    <meta property="twitter:description" content="Building secure, scalable payment gateways and high-performance Laravel applications.">
+    <meta property="twitter:image" content="{{ asset('images/hero_developer.png') }}">
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Anas Fadzrin",
+        "jobTitle": "Software Developer",
+        "url": "{{ url('/') }}",
+        "image": "{{ asset('images/hero_developer.png') }}",
+        "description": "Experienced Laravel developer specializing in FPX & Credit Card payment integration.",
+        "knowsAbout": ["Laravel", "PHP", "Payment Gateways", "PCI-DSS", "API Integration", "Web Development"],
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Kuala Lumpur",
+            "addressCountry": "MY"
+        }
+    }
+    </script>
+
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
 
