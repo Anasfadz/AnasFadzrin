@@ -31,8 +31,8 @@
     <!-- Structured Data (JSON-LD) -->
     <script type="application/ld+json">
     {
-        "@context": "https://schema.org",
-        "@type": "Person",
+        "context": "https://schema.org",
+        "type": "Person",
         "name": "Anas Fadzrin",
         "jobTitle": "Software Developer",
         "url": "{{ url('/') }}",
@@ -40,7 +40,7 @@
         "description": "Experienced Laravel developer specializing in FPX & Credit Card payment integration.",
         "knowsAbout": ["Laravel", "PHP", "Payment Gateways", "PCI-DSS", "API Integration", "Web Development"],
         "address": {
-            "@type": "PostalAddress",
+            "type": "PostalAddress",
             "addressLocality": "Kuala Lumpur",
             "addressCountry": "MY"
         }
@@ -546,7 +546,7 @@
                     drive results.
                 </p>
                 <div class="flex flex-col sm:flex-row justify-center items-center space-y-4 sm:space-y-0 sm:space-x-6">
-                    <a href="mailto:hello@anasfadzrin.com"
+                    <a href="mailto:anasfadzrin@gmail.com"
                         class="px-10 py-4 bg-white text-dark font-bold rounded-full hover:bg-gray-100 transition shadow-xl hover:shadow-2xl transform hover:-translate-y-1">
                         Start a Conversation
                     </a>
@@ -594,8 +594,8 @@
                     <div>
                         <h4 class="font-bold text-dark dark:text-white mb-6">Connect</h4>
                         <ul class="space-y-3 text-gray-500 dark:text-gray-400">
-                            <li><a href="mailto:hello@anasfadzrin.com"
-                                    class="hover:text-primary transition">hello@anasfadzrin.com</a></li>
+                            <li><a href="mailto:anasfadzrin@gmail.com"
+                                    class="hover:text-primary transition">anasfadzrin@gmail.com</a></li>
                             <li>Kuala Lumpur, Malaysia</li>
                         </ul>
                     </div>
