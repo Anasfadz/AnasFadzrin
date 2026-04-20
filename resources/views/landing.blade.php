@@ -8,8 +8,10 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Anas Fadzrin - Software Developer & Payment Gateway Specialist</title>
-    <meta name="description" content="Experienced Laravel developer specializing in FPX & Credit Card payment integration, PCI-DSS compliance, and high-performance web applications.">
-    <meta name="keywords" content="Anas Fadzrin, Laravel Developer, Payment Gateway Integration, PHP, PCI-DSS, API Development, Software Engineer, Malaysia">
+    <meta name="description"
+        content="Experienced Laravel developer specializing in FPX & Credit Card payment integration, PCI-DSS compliance, and high-performance web applications.">
+    <meta name="keywords"
+        content="Anas Fadzrin, Laravel Developer, Payment Gateway Integration, PHP, PCI-DSS, API Development, Software Engineer, Malaysia">
     <meta name="author" content="Anas Fadzrin">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="{{ url('/') }}">
@@ -18,14 +20,16 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="{{ url('/') }}">
     <meta property="og:title" content="Anas Fadzrin - Software Developer & Payment Gateway Specialist">
-    <meta property="og:description" content="Building secure, scalable payment gateways and high-performance Laravel applications.">
+    <meta property="og:description"
+        content="Building secure, scalable payment gateways and high-performance Laravel applications.">
     <meta property="og:image" content="{{ asset('images/hero_developer.png') }}">
 
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:url" content="{{ url('/') }}">
     <meta property="twitter:title" content="Anas Fadzrin - Software Developer & Payment Gateway Specialist">
-    <meta property="twitter:description" content="Building secure, scalable payment gateways and high-performance Laravel applications.">
+    <meta property="twitter:description"
+        content="Building secure, scalable payment gateways and high-performance Laravel applications.">
     <meta property="twitter:image" content="{{ asset('images/hero_developer.png') }}">
 
     <!-- Structured Data (JSON-LD) -->
@@ -339,37 +343,50 @@
         </section>
 
         <!-- Sample Project / Featured Showcase -->
-        <section class="py-24 bg-white dark:bg-slate-900 border-y border-gray-100 dark:border-gray-800">
+        <section class="py-24 bg-white dark:bg-slate-900 border-y border-gray-100 dark:border-gray-800 overflow-hidden">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="grid lg:grid-cols-2 gap-16 items-center">
                     <!-- Content Side -->
                     <div>
-                        <span class="inline-flex items-center px-3 py-1 rounded-full bg-blue-50 dark:bg-blue-900/30 text-blue-600 dark:text-blue-300 text-xs font-bold uppercase tracking-wider mb-6">
+                        <span
+                            class="inline-flex items-center px-3 py-1 rounded-full bg-blue-50 dark:bg-blue-900/30 text-blue-600 dark:text-blue-300 text-xs font-bold uppercase tracking-wider mb-6">
                             Featured Case Study
                         </span>
                         <h2 class="text-3xl lg:text-5xl font-bold text-dark dark:text-white mb-6 leading-tight">
-                            Simple Workspace System
+                            StockOps - Inventory & Product System
                         </h2>
                         <p class="text-lg text-gray-600 dark:text-gray-400 mb-8 leading-relaxed">
-                            A comprehensive workspace management system built to streamline task assignment and project tracking. 
-                            Features include real-time updates, role-based access control, and an intuitive dashboard interface.
+                            A sophisticated multi-tenant inventory management system built to handle product cataloging,
+                            category management, and SKU tracking. Optimized for high-performance data retrieval with a
+                            modern Inertia.js interface.
                         </p>
 
                         <!-- Tech Stack Tags -->
                         <div class="flex flex-wrap gap-3 mb-10">
-                            <span class="px-3 py-1.5 bg-gray-100 dark:bg-slate-800 text-gray-600 dark:text-gray-300 rounded font-medium text-sm">Laravel 10</span>
-                            <span class="px-3 py-1.5 bg-gray-100 dark:bg-slate-800 text-gray-600 dark:text-gray-300 rounded font-medium text-sm">MySQL</span>
-                            <span class="px-3 py-1.5 bg-gray-100 dark:bg-slate-800 text-gray-600 dark:text-gray-300 rounded font-medium text-sm">Bootstrap 5</span>
-                            <span class="px-3 py-1.5 bg-gray-100 dark:bg-slate-800 text-gray-600 dark:text-gray-300 rounded font-medium text-sm">Livewire</span>
+                            <span
+                                class="px-3 py-1.5 bg-gray-100 dark:bg-slate-800 text-gray-600 dark:text-gray-300 rounded font-medium text-sm">Laravel
+                                11</span>
+                            <span
+                                class="px-3 py-1.5 bg-gray-100 dark:bg-slate-800 text-gray-600 dark:text-gray-300 rounded font-medium text-sm">MySQL</span>
+                            <span
+                                class="px-3 py-1.5 bg-gray-100 dark:bg-slate-800 text-gray-600 dark:text-gray-300 rounded font-medium text-sm">Inertia.js</span>
+                            <span
+                                class="px-3 py-1.5 bg-gray-100 dark:bg-slate-800 text-gray-600 dark:text-gray-300 rounded font-medium text-sm">Vue 3</span>
+                            <span
+                                class="px-3 py-1.5 bg-gray-100 dark:bg-slate-800 text-gray-600 dark:text-gray-300 rounded font-medium text-sm">Tailwind CSS</span>
                         </div>
 
                         <div class="flex flex-col sm:flex-row gap-4">
-                            <a href="https://github.com/Anasfadz/simple-workspace-system" target="_blank" class="inline-flex items-center justify-center px-8 py-3 bg-dark dark:bg-white text-white dark:text-dark font-bold rounded-lg shadow-lg hover:shadow-xl transition transform hover:-translate-y-1">
+                            <a href="https://github.com/Anasfadz/StockOps" target="_blank"
+                                class="w-full sm:w-auto inline-flex items-center justify-center px-8 py-3 bg-dark dark:bg-white text-white dark:text-dark font-bold rounded-lg shadow-lg hover:shadow-xl transition transform hover:-translate-y-1">
                                 View Source Code
                             </a>
-                            <a href="https://workspace.anasfadzrin.com" target="_blank" class="inline-flex items-center justify-center px-8 py-3 bg-white dark:bg-slate-800 text-dark dark:text-white border border-gray-200 dark:border-gray-700 font-bold rounded-lg hover:bg-gray-50 dark:hover:bg-slate-700 transition">
-                                <svg class="w-5 h-5 mr-2 text-green-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+                            <a href="https://products.anasfadzrin.com" target="_blank"
+                                class="w-full sm:w-auto inline-flex items-center justify-center px-8 py-3 bg-white dark:bg-slate-800 text-dark dark:text-white border border-gray-200 dark:border-gray-700 font-bold rounded-lg hover:bg-gray-50 dark:hover:bg-slate-700 transition">
+                                <svg class="w-5 h-5 mr-2 text-green-500" fill="none" viewBox="0 0 24 24"
+                                    stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
                                 </svg>
                                 Live Demo
                             </a>
@@ -379,30 +396,30 @@
                     <!-- Visual Side -->
                     <div class="relative group">
                         <!-- Code Visual -->
-                        <div class="relative z-10 bg-slate-900 rounded-xl shadow-2xl p-2 transform rotate-1 transition duration-500 group-hover:rotate-0">
+                        <div
+                            class="relative z-10 bg-slate-900 rounded-xl shadow-2xl p-2 transform rotate-1 transition duration-500 group-hover:rotate-0">
                             <!-- Mac Window Header -->
-                            <div class="flex items-center px-4 py-2 bg-slate-800 rounded-t-lg border-b border-slate-700">
+                            <div
+                                class="flex items-center px-4 py-2 bg-slate-800 rounded-t-lg border-b border-slate-700">
                                 <div class="flex space-x-2">
                                     <div class="w-3 h-3 rounded-full bg-red-500"></div>
                                     <div class="w-3 h-3 rounded-full bg-yellow-500"></div>
                                     <div class="w-3 h-3 rounded-full bg-green-500"></div>
                                 </div>
-                                <div class="flex-1 text-center text-xs font-mono text-gray-500">WorkspaceController.php</div>
+                                <div class="flex-1 text-center text-xs font-mono text-gray-500">ProductController.php
+                                </div>
                             </div>
                             <!-- Code Content -->
                             <div class="p-6 overflow-hidden">
-                                <pre class="font-mono text-sm leading-relaxed"><code class="language-php"><span class="text-purple-400">class</span> <span class="text-yellow-300">WorkspaceController</span> <span class="text-purple-400">extends</span> Controller
+                                <pre class="font-mono text-sm leading-relaxed"><code class="language-php"><span class="text-purple-400">class</span> <span class="text-yellow-300">ProductController</span> <span class="text-purple-400">extends</span> Controller
 {
-    <span class="text-purple-400">public function</span> <span class="text-blue-400">index</span>(): <span class="text-yellow-300">View</span>
+    <span class="text-purple-400">public function</span> <span class="text-blue-400">index</span>(): <span class="text-yellow-300">Response</span>
     {
-        <span class="text-gray-500">// Fetch user workspaces</span>
-        <span class="text-red-400">$workspaces</span> = Auth::<span class="text-blue-400">user</span>()
-            -><span class="text-blue-400">workspaces</span>()
-            -><span class="text-blue-400">with</span>(<span class="text-green-300">'projects'</span>)
-            -><span class="text-blue-400">get</span>();
-            
-        <span class="text-purple-400">return</span> <span class="text-blue-400">view</span>(<span class="text-green-300">'workspace.index'</span>, [
-            <span class="text-green-300">'workspaces'</span> => <span class="text-red-400">$workspaces</span>
+        <span class="text-purple-400">return</span> Inertia::<span class="text-blue-400">render</span>(<span class="text-green-300">'Products/Index'</span>, [
+            <span class="text-green-300">'products'</span> => <span class="text-red-400">Product</span>::<span class="text-blue-400">with</span>(<span class="text-green-300">'category'</span>)
+                -><span class="text-blue-400">latest</span>()
+                -><span class="text-blue-400">paginate</span>(<span class="text-blue-400">10</span>),
+            <span class="text-green-300">'filters'</span> => <span class="text-blue-400">request</span>()-><span class="text-blue-400">all</span>(<span class="text-green-300">'search'</span>)
         ]);
     }
 }</code></pre>
@@ -410,23 +427,30 @@
                         </div>
 
                         <!-- Decor -->
-                        <div class="absolute -top-10 -right-10 w-72 h-72 bg-blue-400 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob"></div>
-                        <div class="absolute -bottom-10 -left-10 w-72 h-72 bg-purple-400 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob animation-delay-2000"></div>
+                        <div
+                            class="absolute -top-10 -right-10 w-72 h-72 bg-blue-400 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob">
+                        </div>
+                        <div
+                            class="absolute -bottom-10 -left-10 w-72 h-72 bg-purple-400 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob animation-delay-2000">
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
 
         <!-- Mobile App Project -->
-        <section class="py-24 bg-gray-50/50 dark:bg-slate-900/50 border-b border-gray-100 dark:border-gray-800">
+        <section
+            class="py-24 bg-gray-50/50 dark:bg-slate-900/50 border-b border-gray-100 dark:border-gray-800 overflow-hidden">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="grid lg:grid-cols-2 gap-16 items-center">
                     <!-- Visual Side (Left) -->
                     <div class="order-2 lg:order-1 relative group">
                         <!-- Code Visual -->
-                        <div class="relative z-10 bg-slate-900 rounded-xl shadow-2xl p-2 transform -rotate-1 transition duration-500 group-hover:rotate-0">
+                        <div
+                            class="relative z-10 bg-slate-900 rounded-xl shadow-2xl p-2 transform -rotate-1 transition duration-500 group-hover:rotate-0">
                             <!-- Window Header -->
-                            <div class="flex items-center px-4 py-2 bg-slate-800 rounded-t-lg border-b border-slate-700">
+                            <div
+                                class="flex items-center px-4 py-2 bg-slate-800 rounded-t-lg border-b border-slate-700">
                                 <div class="flex space-x-2">
                                     <div class="w-3 h-3 rounded-full bg-red-500"></div>
                                     <div class="w-3 h-3 rounded-full bg-yellow-500"></div>
@@ -462,40 +486,56 @@
                         </div>
 
                         <!-- Decor -->
-                        <div class="absolute -top-10 -left-10 w-72 h-72 bg-teal-400 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob"></div>
-                        <div class="absolute -bottom-10 -right-10 w-72 h-72 bg-emerald-400 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob animation-delay-2000"></div>
+                        <div
+                            class="absolute -top-10 -left-10 w-72 h-72 bg-teal-400 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob">
+                        </div>
+                        <div
+                            class="absolute -bottom-10 -right-10 w-72 h-72 bg-emerald-400 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob animation-delay-2000">
+                        </div>
                     </div>
 
                     <!-- Content Side (Right) -->
                     <div class="order-1 lg:order-2">
-                        <span class="inline-flex items-center px-3 py-1 rounded-full bg-teal-50 dark:bg-teal-900/30 text-teal-600 dark:text-teal-300 text-xs font-bold uppercase tracking-wider mb-6">
+                        <span
+                            class="inline-flex items-center px-3 py-1 rounded-full bg-teal-50 dark:bg-teal-900/30 text-teal-600 dark:text-teal-300 text-xs font-bold uppercase tracking-wider mb-6">
                             Mobile Development
                         </span>
                         <h2 class="text-3xl lg:text-5xl font-bold text-dark dark:text-white mb-6 leading-tight">
                             Mobile App & API
                         </h2>
                         <p class="text-lg text-gray-600 dark:text-gray-400 mb-8 leading-relaxed">
-                            A seamless mobile experience backed by a robust RESTful API. 
-                            Demonstrates secure token-based authentication (Sanctum), real-time data synchronization, and optimized JSON response structures for low-latency performance.
+                            A seamless mobile experience backed by a robust RESTful API.
+                            Demonstrates secure token-based authentication (Sanctum), real-time data synchronization,
+                            and optimized JSON response structures for low-latency performance.
                         </p>
 
                         <!-- Tech Stack Tags -->
                         <div class="flex flex-wrap gap-3 mb-10">
-                            <span class="px-3 py-1.5 bg-gray-100 dark:bg-slate-800 text-gray-600 dark:text-gray-300 rounded font-medium text-sm">Flutter</span>
-                            <span class="px-3 py-1.5 bg-gray-100 dark:bg-slate-800 text-gray-600 dark:text-gray-300 rounded font-medium text-sm">Laravel Sanctum</span>
-                            <span class="px-3 py-1.5 bg-gray-100 dark:bg-slate-800 text-gray-600 dark:text-gray-300 rounded font-medium text-sm">REST API</span>
+                            <span
+                                class="px-3 py-1.5 bg-gray-100 dark:bg-slate-800 text-gray-600 dark:text-gray-300 rounded font-medium text-sm">Flutter</span>
+                            <span
+                                class="px-3 py-1.5 bg-gray-100 dark:bg-slate-800 text-gray-600 dark:text-gray-300 rounded font-medium text-sm">Laravel
+                                Sanctum</span>
+                            <span
+                                class="px-3 py-1.5 bg-gray-100 dark:bg-slate-800 text-gray-600 dark:text-gray-300 rounded font-medium text-sm">REST
+                                API</span>
                         </div>
 
                         <div class="flex flex-col sm:flex-row gap-4">
-                            <a href="/apk/app-release.apk" target="_blank" download class="inline-flex items-center justify-center px-8 py-3 bg-teal-600 hover:bg-teal-700 text-white font-bold rounded-lg shadow-lg hover:shadow-xl transition transform hover:-translate-y-1">
+                            <a href="/apk/app-release.apk" target="_blank" download
+                                class="w-full sm:w-auto inline-flex items-center justify-center px-8 py-3 bg-teal-600 hover:bg-teal-700 text-white font-bold rounded-lg shadow-lg hover:shadow-xl transition transform hover:-translate-y-1">
                                 <svg class="w-5 h-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
                                 </svg>
                                 Download APK
                             </a>
-                            <a href="https://github.com/Anasfadz/api_anas_mobile" target="_blank" class="inline-flex items-center justify-center px-8 py-3 bg-white dark:bg-slate-800 text-dark dark:text-white border border-gray-200 dark:border-gray-700 font-bold rounded-lg hover:bg-gray-50 dark:hover:bg-slate-700 transition">
+                            <a href="https://github.com/Anasfadz/api_anas_mobile" target="_blank"
+                                class="inline-flex items-center justify-center px-8 py-3 bg-white dark:bg-slate-800 text-dark dark:text-white border border-gray-200 dark:border-gray-700 font-bold rounded-lg hover:bg-gray-50 dark:hover:bg-slate-700 transition">
                                 <svg class="w-5 h-5 mr-2 text-gray-500" fill="currentColor" viewBox="0 0 24 24">
-                                    <path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd" />
+                                    <path fill-rule="evenodd"
+                                        d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"
+                                        clip-rule="evenodd" />
                                 </svg>
                                 GitHub Repo
                             </a>
